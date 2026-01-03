@@ -1,0 +1,44 @@
+<% layout("/layouts/boilerplate") %>
+<div class="profile">
+      <% if (token==undefined) { %>
+        <!-- HTML content to display if the condition is true -->
+        <div>
+            <img src="" alt="">
+
+            <div>
+                <form action="/login" method="GET">
+                    <button>Login</button>
+                </form>
+                <form action="/signup" method="GET">
+                    <button>SignUp</button>
+                </form>
+
+            </div>
+
+
+        </div>
+
+        <% } else { %>
+            <!-- HTML content to display if the condition is false -->
+            <img src="<%= %>" alt="">
+            <h1>
+                <%= %>
+            </h1>
+            <p>
+                <%= %>
+            </p>
+
+            <div>
+                <ul>
+                    <li><a href="/listings/new">Add Listing</a></li>
+                    <li><a href="/listings/me">My Listing</a></li>
+                    <li><a href="/listings/myReviews">My Reviews</a></li>
+                    <li><a href="/user/myBookings">My Bookings</a></li>
+                    <li><a href="/logout">LogOut</a></li>
+
+                </ul>
+            </div>
+            <% } %>
+
+</div>
+   

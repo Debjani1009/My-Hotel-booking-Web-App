@@ -1,0 +1,224 @@
+body{
+    background-color: rgb(232, 245, 245);
+     font-family: "Plus Jakarta Sans", sans-serif;
+}
+.container{
+   color: rgb(212, 142, 120);
+}
+.navbar{
+   display: grid;
+   grid-template-columns: 1fr 5fr 2fr;
+    gap: 5vw;
+}
+#logo{
+   margin-left:5vw;
+   color: rgb(238, 114, 77);
+   font-family: "Dancing Script" !important;
+    font-optical-sizing: auto;
+   font-weight: 700;
+}
+.nav_items{
+     display: flex; gap: 5vw;list-style-type:none;
+     justify-content: flex-end;
+     font-size: 13px;
+}
+
+li a{
+   text-decoration: none;
+}
+/*Home Page*/
+
+.btn{
+   height: 35px;
+   border: none;
+   border-radius: 20px;
+   background-color: rgb(229, 106, 69);
+   color: white;
+  
+}
+.addbtnbox{
+ display: flex;
+ align-items: center;
+ justify-content: center;
+
+}
+.bthAddList{
+   
+   position: absolute;
+   top : 20px;
+   right: 5vw;
+}
+.slider-container{
+   text-align: center;
+   margin: 10px;
+}
+.slider-container img {
+   height: 25vh;
+   width: 95vw;
+    object-fit: cover; 
+    border-radius: 20px;
+}
+.homeShow{
+   display: flex;
+   gap: 10px;
+   overflow: scroll;
+    -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;
+}
+
+/*All Listing*/
+.card img{
+   height:30vh;
+   width: 30vw;
+   border-radius: 20px;
+}
+.card a{
+  text-decoration: none;
+  color: rgb(212, 142, 120);
+}
+
+.card{
+  
+   text-align: center;
+}
+.allListings{
+   display:grid;
+   grid-template-columns:repeat(3,1fr);
+   grid-template-rows: repeat(auto,1fr);
+   gap: 25px;
+}
+
+/*add new listing*/
+.nonDes{
+   height: 20px;
+   border-radius: 10px;
+   margin: 10px;
+}
+.des{
+   height: 40px;
+    
+   border-radius: 15px;
+}
+.form{
+   text-align: center;
+   height: 70vh;
+}
+.add{
+     width: 50px;
+     margin-top: 30px;
+}
+/*edit List*/
+.editbtn{
+   width: 60px;
+}
+/*footer*/
+footer{
+   text-align: center;
+}
+footer a{
+   text-decoration: none;
+   color: rgb(0, 0, 0);
+}
+.social_media{
+   display: flex;
+   justify-content: center;
+   gap: 30px;
+}
+/*show List*/
+.showDet{
+   margin:10px 5vw 10px 5vw;
+}
+.showDet img{
+    width: 85vw;
+    height: 35vh;
+    border-radius: 20px;
+}
+.showBtns{
+   width: 50vw;
+   display: flex;
+   justify-content: space-around;
+}
+
+
+/*profile*/
+.profile{
+   height: 70vh;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media screen and (max-width:650px){
+   .allListings{
+      grid-template-columns:1fr;
+   }
+   .card img{
+    width: 70vw;
+    height: 35vh;
+   }
+.nav_menu{
+   display: none;
+}
+.nav_bar{
+   margin-right: 20px;
+
+}
+
+}
+@media screen and (min-width:650px) and (max-width:900px){
+   .allListings{
+      grid-template-columns:repeat(2,1fr);
+   }
+    .card img{
+    width: 42vw;
+    height: 35vh;
+   }
+   .nav_bar{
+   display: none;
+}
+  .showDet img{
+    width: 50vw;
+    height: 35vh;
+}
+
+  
+}
+@media screen and (min-width:900px) and (max-width:1200px){
+   .nav_bar{
+      display: none;
+   }
+    .showDet img{
+    width: 35vw;
+    height: 40vh;
+}
+}
+   
+@media screen and (min-width:1200px) {
+   .allListings{
+      grid-template-columns:repeat(4,1fr);
+   }
+    .card img{
+    width: 25vw;
+    height: 30vh;
+   }
+   .nav_bar{
+   display: none;
+   
+}
+   .showDet img{
+    width: 30vw;
+    height: 40vh;
+}
+}
